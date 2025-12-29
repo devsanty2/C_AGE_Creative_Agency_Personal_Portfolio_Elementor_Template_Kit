@@ -1,0 +1,175 @@
+{
+    "version": "0.4",
+    "title": "CTA",
+    "type": "section",
+    "metadata": {
+        "template_type": "section-footer",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_canvas"
+    },
+    "content": [
+        {
+            "id": "79af26c0",
+            "settings": {
+                "structure": "20",
+                "background_background": "classic",
+                "background_color": "#F4F4F4",
+                "background_overlay_position": "center center",
+                "background_overlay_repeat": "no-repeat",
+                "padding": {
+                    "unit": "px",
+                    "top": "250",
+                    "right": "0",
+                    "bottom": "130",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 0.65000000000000002,
+                    "sizes": []
+                },
+                "background_overlay_position_tablet": "center center",
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "60",
+                    "right": "30",
+                    "bottom": "60",
+                    "left": "30",
+                    "isLinked": false
+                },
+                "background_image": {
+                    "url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/colleagues-work-in-office-using-computers-PV56LCS.jpg",
+                    "id": 3271
+                },
+                "background_position": "center center",
+                "background_position_tablet": "center center",
+                "background_repeat": "no-repeat",
+                "background_repeat_tablet": "no-repeat",
+                "background_size": "cover",
+                "background_position_mobile": "center left",
+                "background_overlay_background": "classic",
+                "__globals__": {
+                    "background_overlay_color": "globals\/colors?id=642f782"
+                }
+            },
+            "elements": [
+                {
+                    "id": "2979ac56",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": 78.25,
+                        "animation": "fadeIn",
+                        "_inline_size_tablet": 90,
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "20",
+                            "bottom": "0",
+                            "left": "20",
+                            "isLinked": false
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "4ca2659e",
+                            "settings": {
+                                "widget_title": "Ready to work together?",
+                                "tab_style_1_code": "SVG CODE HERE",
+                                "tab_style_2_code": "SVG CODE HERE",
+                                "widget_alignment": "left",
+                                "widget_stroke_title_enable": "stroke_enable",
+                                "widget_stroke_stroke_width": {
+                                    "unit": "px",
+                                    "size": 2,
+                                    "sizes": []
+                                },
+                                "__globals__": {
+                                    "content_typography1_typography": "globals\/typography?id=66f8f37",
+                                    "widget_title_solid_color": "globals\/colors?id=080a05b",
+                                    "widget_stroke_stroke_color": "globals\/colors?id=primary"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "b_typography",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "1446b4aa",
+                            "settings": {
+                                "space": {
+                                    "unit": "px",
+                                    "size": 20,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "spacer",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "3f37e4ef",
+                            "settings": {
+                                "widget_type": "noise",
+                                "widget_text": "Let\u2019s talk",
+                                "website_link": {
+                                    "url": "#",
+                                    "is_external": true,
+                                    "nofollow": true,
+                                    "custom_attributes": ""
+                                },
+                                "widget_box_background_background": "classic",
+                                "widget_hover_box_background_background": "classic",
+                                "btn_typography1_typography": "custom",
+                                "btn_typography1_font_family": "Montserrat",
+                                "btn_typography1_font_size": {
+                                    "unit": "px",
+                                    "size": 20,
+                                    "sizes": []
+                                },
+                                "btn_typography1_font_weight": "700",
+                                "__globals__": {
+                                    "btn_typography1_typography": "",
+                                    "widget_box_background_color": "",
+                                    "widget_hover_box_background_color": ""
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "b_button",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                },
+                {
+                    "id": "786e659c",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": 21.710000000000001,
+                        "_inline_size_tablet": 10,
+                        "hide_mobile": "hidden-phone"
+                    },
+                    "elements": [
+                        {
+                            "id": "1cc9791e",
+                            "settings": [],
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "spacer",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        }
+    ]
+}

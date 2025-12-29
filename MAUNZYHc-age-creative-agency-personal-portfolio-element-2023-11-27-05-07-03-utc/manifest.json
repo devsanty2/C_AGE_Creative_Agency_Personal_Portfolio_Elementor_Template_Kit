@@ -1,0 +1,1111 @@
+{
+    "manifest_version": "1.0.20",
+    "title": "C.AGE - Creative Agency or Personal Portfolio Minimal Black Version",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/puzzlerbox.com\/templatekits-free",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Case Studies",
+            "screenshot": "screenshots\/case-studies.jpg",
+            "source": "templates\/case-studies.json",
+            "preview_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/template-kit\/case-studies\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Project Single Page",
+            "screenshot": "screenshots\/project-single-page.jpg",
+            "source": "templates\/project-single-page.json",
+            "preview_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/template-kit\/project-single-page\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "What We Do",
+            "screenshot": "screenshots\/what-we-do.jpg",
+            "source": "templates\/what-we-do.json",
+            "preview_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/template-kit\/what-we-do\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/template-kit\/who-we-are\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Journal",
+            "screenshot": "screenshots\/journal.jpg",
+            "source": "templates\/journal.json",
+            "preview_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/template-kit\/journal\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Post Single Page",
+            "screenshot": "screenshots\/post-single-page.jpg",
+            "source": "templates\/post-single-page.json",
+            "preview_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/template-kit\/post-single-page\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "CTA",
+            "screenshot": "screenshots\/cta.jpg",
+            "source": "templates\/cta.json",
+            "preview_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/template-kit\/cta\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact-MetForm",
+            "screenshot": "screenshots\/contact-metform.jpg",
+            "source": "templates\/contact-metform.json",
+            "preview_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/template-kit\/contact-metform\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Typography",
+            "screenshot": "screenshots\/typography.jpg",
+            "source": "templates\/typography.json",
+            "preview_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/template-kit\/typography\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Black Widgets",
+            "version": "1.1.5",
+            "file": "black-widgets\/black-widgets.php",
+            "author": "Modernaweb"
+        },
+        {
+            "name": "Dynamic Animations for Elementor",
+            "version": "1.0.0",
+            "file": "dynamic-animations-for-elementor\/dynamic-animations-for-elementor.php",
+            "author": "Dynamic.ooo"
+        },
+        {
+            "name": "Jeg Elementor Kit",
+            "version": "1.10.2",
+            "file": "jeg-elementor-kit\/jeg-elementor-kit.php",
+            "author": "JegStudio"
+        },
+        {
+            "name": "Make Column Clickable Elementor",
+            "version": "1.3.1",
+            "file": "make-column-clickable-elementor\/make-column-clickable-elementor.php",
+            "author": "Fernando Acosta"
+        },
+        {
+            "name": "MetForm",
+            "version": "1.5.1",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.3.1",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor Header & Footer Builder",
+            "version": "1.6.3",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force, Nikhil Chavan"
+        }
+    ],
+    "images": [
+        {
+            "filename": "bg_01.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/07\/bg_01-800x700.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/journal.json",
+                    "name": "Journal"
+                }
+            ],
+            "filesize": 74525,
+            "dimensions": [
+                1200,
+                1050
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "bg_02.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/07\/bg_02-800x700.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 70615,
+            "dimensions": [
+                1200,
+                1050
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "bg_03.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/07\/bg_03-800x700.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/case-studies.json",
+                    "name": "Case Studies"
+                },
+                {
+                    "source": "templates\/what-we-do.json",
+                    "name": "What We Do"
+                },
+                {
+                    "source": "templates\/post-single-page.json",
+                    "name": "Post Single Page"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 78732,
+            "dimensions": [
+                1200,
+                1050
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "03_preview3-2.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/03_preview3-2-800x280.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 95994,
+            "dimensions": [
+                1600,
+                560
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/can-500ml-mock-up-H4UATG5"
+        },
+        {
+            "filename": "aaron-burden-RgTI2KaQ5N4-unsplash.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/aaron-burden-RgTI2KaQ5N4-unsplash-800x280.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 99768,
+            "dimensions": [
+                1600,
+                560
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/RgTI2KaQ5N4"
+        },
+        {
+            "filename": "01_preview1-2.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/01_preview1-2-800x280.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 79054,
+            "dimensions": [
+                1600,
+                560
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/chocolate-mock-up-6K4586N"
+        },
+        {
+            "filename": "line.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/05\/line.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 2189,
+            "dimensions": [
+                466,
+                478
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "people-in-the-office-5GEEZ26.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/people-in-the-office-5GEEZ26-800x356.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 209873,
+            "dimensions": [
+                1800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-5GEEZ26"
+        },
+        {
+            "filename": "03-elements-geometric-pattern-collection-XYXEGE.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/03-elements-geometric-pattern-collection-XYXEGE.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/what-we-do.json",
+                    "name": "What We Do"
+                }
+            ],
+            "filesize": 14341,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/geometric-pattern-collection-XYXEGE"
+        },
+        {
+            "filename": "02-elements-geometric-pattern-collection-XYXEGE.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/02-elements-geometric-pattern-collection-XYXEGE.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/what-we-do.json",
+                    "name": "What We Do"
+                }
+            ],
+            "filesize": 15708,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/geometric-pattern-collection-XYXEGE"
+        },
+        {
+            "filename": "01-elements-geometric-pattern-collection-XYXEGE.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/01-elements-geometric-pattern-collection-XYXEGE.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/what-we-do.json",
+                    "name": "What We Do"
+                }
+            ],
+            "filesize": 24808,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/geometric-pattern-collection-XYXEGE"
+        },
+        {
+            "filename": "fwa.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/fwa.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 3606,
+            "dimensions": [
+                100,
+                50
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "awwwards.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/awwwards.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 4024,
+            "dimensions": [
+                100,
+                50
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "cssda.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/cssda.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 3920,
+            "dimensions": [
+                100,
+                50
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "law.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/law.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 8029,
+            "dimensions": [
+                100,
+                50
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo_12.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/05\/logo_12.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 4770,
+            "dimensions": [
+                400,
+                233
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo_10.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/05\/logo_10.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 1299,
+            "dimensions": [
+                400,
+                233
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo_11.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/05\/logo_11.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 2011,
+            "dimensions": [
+                400,
+                233
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo_08.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/05\/logo_08.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 1810,
+            "dimensions": [
+                400,
+                233
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo_09.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/05\/logo_09.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 1518,
+            "dimensions": [
+                400,
+                233
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo_07.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/05\/logo_07.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 1961,
+            "dimensions": [
+                400,
+                233
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo_05.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/05\/logo_05.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 1781,
+            "dimensions": [
+                400,
+                233
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo_06.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/05\/logo_06.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 2250,
+            "dimensions": [
+                400,
+                233
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "karsten-winegeart-F1PDaeAyr1A-unsplash.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/karsten-winegeart-F1PDaeAyr1A-unsplash.jpg",
+            "templates": [
+                {
+                    "source": "templates\/case-studies.json",
+                    "name": "Case Studies"
+                },
+                {
+                    "source": "templates\/what-we-do.json",
+                    "name": "What We Do"
+                }
+            ],
+            "filesize": 21622,
+            "dimensions": [
+                645,
+                400
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/N0Ai_Hc5s0I"
+        },
+        {
+            "filename": "prj_01-1.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/prj_01-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/case-studies.json",
+                    "name": "Case Studies"
+                }
+            ],
+            "filesize": 125167,
+            "dimensions": [
+                800,
+                1045
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/can-500ml-mock-up-H4UATG5"
+        },
+        {
+            "filename": "car-54GY3F2.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/car-54GY3F2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/case-studies.json",
+                    "name": "Case Studies"
+                },
+                {
+                    "source": "templates\/what-we-do.json",
+                    "name": "What We Do"
+                }
+            ],
+            "filesize": 175127,
+            "dimensions": [
+                800,
+                534
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-54GY3F2"
+        },
+        {
+            "filename": "02_img.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/02_img.jpg",
+            "templates": [
+                {
+                    "source": "templates\/case-studies.json",
+                    "name": "Case Studies"
+                }
+            ],
+            "filesize": 29683,
+            "dimensions": [
+                571,
+                720
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "smiling-young-woman-walking-with-earphones-ad-mobi-PN8C8S8.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/smiling-young-woman-walking-with-earphones-ad-mobi-PN8C8S8.jpg",
+            "templates": [
+                {
+                    "source": "templates\/case-studies.json",
+                    "name": "Case Studies"
+                }
+            ],
+            "filesize": 152411,
+            "dimensions": [
+                800,
+                862
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PN8C8S8"
+        },
+        {
+            "filename": "portfolio_04-1.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/05\/portfolio_04-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/case-studies.json",
+                    "name": "Case Studies"
+                }
+            ],
+            "filesize": 68695,
+            "dimensions": [
+                800,
+                556
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/graphicriver.net\/item\/flyer-poster-and-billboard-mockups\/7858314"
+        },
+        {
+            "filename": "innovation-in-business-FFCR3RW.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/innovation-in-business-FFCR3RW.jpg",
+            "templates": [
+                {
+                    "source": "templates\/case-studies.json",
+                    "name": "Case Studies"
+                }
+            ],
+            "filesize": 62973,
+            "dimensions": [
+                800,
+                556
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-FFCR3RW"
+        },
+        {
+            "filename": "04_Can_500ml.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/04_Can_500ml-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/project-single-page.json",
+                    "name": "Project Single Page"
+                }
+            ],
+            "filesize": 160068,
+            "dimensions": [
+                2200,
+                1469
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/can-500ml-mock-up-H4UATG5"
+        },
+        {
+            "filename": "p_01.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/p_01.jpg",
+            "templates": [
+                {
+                    "source": "templates\/project-single-page.json",
+                    "name": "Project Single Page"
+                },
+                {
+                    "source": "templates\/post-single-page.json",
+                    "name": "Post Single Page"
+                }
+            ],
+            "filesize": 77213,
+            "dimensions": [
+                800,
+                1045
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/can-500ml-mock-up-H4UATG5"
+        },
+        {
+            "filename": "p_02.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/p_02.jpg",
+            "templates": [
+                {
+                    "source": "templates\/project-single-page.json",
+                    "name": "Project Single Page"
+                }
+            ],
+            "filesize": 71984,
+            "dimensions": [
+                800,
+                1045
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/can-500ml-mock-up-H4UATG5"
+        },
+        {
+            "filename": "p_03.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/p_03.jpg",
+            "templates": [
+                {
+                    "source": "templates\/project-single-page.json",
+                    "name": "Project Single Page"
+                }
+            ],
+            "filesize": 100143,
+            "dimensions": [
+                800,
+                1045
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/can-500ml-mock-up-H4UATG5"
+        },
+        {
+            "filename": "prj_01.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/prj_01.jpg",
+            "templates": [
+                {
+                    "source": "templates\/what-we-do.json",
+                    "name": "What We Do"
+                }
+            ],
+            "filesize": 38246,
+            "dimensions": [
+                800,
+                1045
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/graphicriver.net\/item\/box-mockup\/31711332"
+        },
+        {
+            "filename": "business-people-design-architecture-ideas-concept-PSFWR2H.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/05\/business-people-design-architecture-ideas-concept-PSFWR2H.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 96463,
+            "dimensions": [
+                650,
+                906
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PSFWR2H"
+        },
+        {
+            "filename": "happy-bearded-man-sitting-in-office-working-5HT4XK3.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/07\/happy-bearded-man-sitting-in-office-working-5HT4XK3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 66348,
+            "dimensions": [
+                650,
+                938
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-5HT4XK3"
+        },
+        {
+            "filename": "logo_04.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/05\/logo_04.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 2241,
+            "dimensions": [
+                400,
+                233
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo_03.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/05\/logo_03.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 2403,
+            "dimensions": [
+                400,
+                233
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo_02.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/05\/logo_02.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 1951,
+            "dimensions": [
+                400,
+                233
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo_01.png",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/05\/logo_01.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                }
+            ],
+            "filesize": 1612,
+            "dimensions": [
+                400,
+                233
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "post_img.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/post_img-800x356.jpg",
+            "templates": [
+                {
+                    "source": "templates\/post-single-page.json",
+                    "name": "Post Single Page"
+                }
+            ],
+            "filesize": 275507,
+            "dimensions": [
+                1800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/can-500ml-mock-up-H4UATG5"
+        },
+        {
+            "filename": "colleagues-work-in-office-using-computers-PV56LCS.jpg",
+            "thumbnail_url": "https:\/\/puzzlerbox.com\/templatekits-free\/personal-portfolio\/wp-content\/uploads\/sites\/7\/2021\/06\/colleagues-work-in-office-using-computers-PV56LCS-800x356.jpg",
+            "templates": [
+                {
+                    "source": "templates\/cta.json",
+                    "name": "CTA"
+                }
+            ],
+            "filesize": 137234,
+            "dimensions": [
+                1800,
+                801
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PV56LCS"
+        }
+    ]
+}
